@@ -1,0 +1,18 @@
+[
+    {
+        "transactionId": 1001,
+        "cardNumber": "411111111111111",
+        "locationCode": "STO-01",
+        "productName": "Wireless Mouse",
+        "amount": 19.99,
+        "timestamp": "2026-02-27T08:50:10Z"
+    },
+    {
+        "transactionId": 1002,
+        "cardNumber": "400000000000002",
+        "locationCode": "STO-02",
+        "productName": "keyboard",
+        "amount": 25.00,
+        "timestamp": "2026-02-27T06:15:30Z"
+    }
+]
