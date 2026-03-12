@@ -15,11 +15,11 @@ Insert / Update / Revoke
         |
 Save Audit logs
 
-Tech Stack
-.NET 
-Entity Framework Core
-SQLite Database
-xUnit
+Tech Stack:
+.NET |
+Entity Framework Core |
+SQLite Database |
+xUnit |
 Mock JSON API feed
 
 Features
