@@ -39,13 +39,14 @@ Finalized records cannot be changed
 repeated runs do not create duplicates
 updates occur when changes take place
 
-Steps to Run the Application 
-clone the project
-dotnet restore //dependencies
-dotnet build //build the project
-dotnet run //run the application
+Steps to Run the Application
+<br>
+clone the project <br>
+dotnet restore //dependencies <br>
+dotnet build //build the project <br>
+dotnet run //run the application <br>
 
-Running Tests
+Running Tests:
 dotnet test 
 
 Mock Data is read from: mock-transactions.json
